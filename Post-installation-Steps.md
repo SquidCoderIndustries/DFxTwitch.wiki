@@ -4,6 +4,8 @@ You've already got:
 - Mix It Up installed
 - DFxTwitch MIU commands (installed via the installer)
 
+Now let's finish setting things up by creating the **Channel Point Rewards in Mix It Up**, so viewers can trigger the magic!
+
 ---
 ### Part 1: The Easy Imports
 1. Open **Mix It Up**.
@@ -31,19 +33,31 @@ You've already got:
 5. Go to the `DFxTwitch` folder, and then go to `/Mix It Up/Events`.
 6. Import the `Dorf Chat` file.
 
-### Part 4: Create Channel Point Redeems in Mix It Up and attach the commands to them
+### Part 4: Create Channel Point Rewards in Mix It Up and attach the commands to the redeems
 1. Go to the **"Twitch Channel Points"** section on the left sidebar.
 2. Click **"Create New Channel Point Reward"** at the bottom middle.
 3. Fill in the name as you like (check the `Filemap` for recomendations) and hit "Ok".
 4. In the `DFxTwitch` folder, go to the `Mix It Up` folder.
 5. Find the folder that has the commmands you want (check the `Filemap` text file)
 6. Double-click on the command file.
-7. Change the import type to `Twitch Channel Points` and hit "Ok".
-8. Set the reward name to match the correct redeem name and then hit the save disk button.
-9. Repeat this for everything else you will want. Again, check the `Filemap`
+7. Change the import type to matching type (check "Import Type" in `Filemap`) and hit "Ok".
+8. Set the reward name to match the correct redeem name and then hit the save disk button. Note: There will be duplicates but this is temporary and visual only. Swapping to any other sidebar menu and back fixes this bug.
+9. Repeat this for everything else you will want. (Again, check the `Filemap`)
 
 ###  Part 5: Test It!
 
 - In OBS you can redeem the channel points an infinite number of times.
 - Viewers (or you, from another account) can also redeem the reward.
-- If everything’s linked right, the command will fire automatically.
+- If everything's linked right, the command will fire automatically.
+
+### Part 6: In-game options
+- If you want to have stream chat in game do the following:
+    1. Set your stream game to Dwarf Fortress
+    2. Launch Dwarf Fortress
+    3. On the title screen, open the control panel with the text button in the top left or with `/`
+    4. Go to the "UI Overlays" tab and type in the word "chat"
+    5. Enable the `twitch-alerts.chatbox` overlay
+
+#### Appendix A: Various Notes
+When importing the `Generic Check` and `Spawn Something` commands, you will need to edit them to fit your needs.
+For the checks, you need to set the `checktype` and `checkTarg` **values** (the right side things in angle brackets "<>")
