@@ -1,3 +1,5 @@
+To install versions linked here, please refer to the `DFHack Docs <https://docs.dfhack.org/en/stable/docs/Installing.html#installing-dfhack>`_
+
 +------------------------+---------------+----------------+
 | DFxTwitch Version      |   SquidHack   |     DFHack     |
 +========================+===============+================+
