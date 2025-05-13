@@ -1,14 +1,12 @@
-You've already got:
+This guide assumes that you've already got:
 
 - Twitch account
-- Mix It Up installed
+- Mix It Up installed and set up
 - DFxTwitch MIU commands (installed via the installer)
-
-Now let's finish setting things up by creating the **Channel Point Rewards in Mix It Up**, so viewers can trigger the magic!
 
 ---
 ### Part 1: The Easy Imports
-1. Open **Mix It Up**.
+1. Open **Mix It Up**. (Restart it if you had it open from doing the setup)
 2. Open the `DFxTwitch` folder in your computer's `Documents` folder.
 3. In the DFxTwitch folder, go to the `Mix It Up` folder.
 4. In the `Joining` folder, double-click on the `checkProf` file.
