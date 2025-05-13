@@ -1,4 +1,5 @@
 To install versions linked here, please refer to the `DFHack Docs <https://docs.dfhack.org/en/stable/docs/Installing.html#installing-dfhack>`_
+If you are installing SquidHack and you get a 404 error, it's likely because you need to be logged in to download.
 
 +------------------------+---------------+----------------+
 | DFxTwitch Version      |   SquidHack   |     DFHack     |
@@ -9,4 +10,4 @@ To install versions linked here, please refer to the `DFHack Docs <https://docs.
 +------------------------+---------------+----------------+
 
 
-.. _51.11-r1.2: https://github.com/SquidCoderIndustries/dfhack/actions/runs/14963695233/artifacts/3103254583>
+.. _51.11-r1.2: https://github.com/SquidCoderIndustries/dfhack/actions/runs/14963695233/artifacts/3103254583
