@@ -1,5 +1,3 @@
-If you are installing SquidHack and you get a 404 error, it's likely because you need to be logged in to download.
-
 +------------------------+---------------+----------------+
 | DFxTwitch Version      |   SquidHack   |     DFHack     |
 +========================+===============+================+
