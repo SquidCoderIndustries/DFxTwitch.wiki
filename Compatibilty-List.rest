@@ -13,4 +13,4 @@ If you are installing SquidHack and you get a 404 error, it's likely because you
 +------------------------+---------------+----------------+
 
 
-.. _51.11-r1.2: https://github.com/SquidCoderIndustries/dfhack/actions/runs/14963695233/artifacts/3103254583
+.. _51.11-r1.2: https://github.com/SquidCoderIndustries/DFxTwitch/releases/download/v0.1.0/SquidHack_Installer.exe
