@@ -1,5 +1,3 @@
-# DFxTwitch Setup Instructions
-
 Welcome to DFxTwitch! Follow these steps to integrate your Twitch and Discord accounts so you can start streaming and triggering in-game events.
 
 ---
