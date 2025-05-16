@@ -12,7 +12,7 @@ If you have installed DFxTwitch and need help setting it up, look at the [Setup 
 ---
 ### Testers
 
-The following people helper test this during its Closed Beta period. Please check them out and show them some support:
+The following people helped test this during its Closed Beta period. Please check them out and show them some support:
 
 - [c1aybourne](https://www.twitch.tv/c1aybourne)
 - [djempirical](https://www.twitch.tv/djempirical)
