@@ -11,7 +11,7 @@ To connect DFxTwitch to your Twitch account, you need to create a Twitch Develop
 1. Go to the [Twitch Developer Console](https://dev.twitch.tv/console/apps).
 2. Click **“+ Register Your Application”**.
 3. Fill in the form:
-   - **Name**: `Mountainhome` (or any name you like, though you can't name it DFxTwitch)
+   - **Name**: (any name you like, though you can't name it anything with `Twitch` in the name etc)
    - **OAuth Redirect URLs**:  
      `http://localhost:3000`  
      > This must be **exactly** as shown.
