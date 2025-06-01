@@ -3,5 +3,5 @@ Future Plans (in no particular order):
 - Managing Noble Positions
 - Chat making mandates
 - Causing Strange moods
-- Spawn arbitrary units
+- Spawn arbitrary units _(Progress coming soon?)_
 - Re-roll random names of things
