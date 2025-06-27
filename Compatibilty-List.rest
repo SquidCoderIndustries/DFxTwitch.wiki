@@ -3,8 +3,11 @@ Check the title bar of DFxTwitch to see your version.
 +------------------------+---------------+----------------+
 | DFxTwitch Version      |   SquidHack   |     DFHack     |
 +========================+===============+================+
-| 0.0.1.x                | `51.11-r1.2`_ | Not Compatible |
+| <= 0.0.1.28            | `51.11-r1.2`_ | Not Compatible |
 +------------------------+---------------+----------------+
+| >= 0.0.1.29            |  `51.13-r1`_  | Not Compatible |
++------------------------+---------------+----------------+
+
 
 +------------------------+---------------+----------------+
 | Github Release         |   SquidHack   |     DFHack     |
@@ -21,3 +24,4 @@ Check the title bar of DFxTwitch to see your version.
 
 
 .. _51.11-r1.2: https://github.com/SquidCoderIndustries/DFxTwitch/releases/download/v0.1.0/SquidHack_Installer.exe
+.. _51.13-r1: https://mega.nz/file/H24HxR5R#mzzcZpRgcSmTrf5UuJ2YQz3KYnxNOPd-yBsBVrLJhLY
