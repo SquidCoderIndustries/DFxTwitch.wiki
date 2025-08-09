@@ -1,7 +1,7 @@
 Welcome to the DFxTwitch wiki!
 
 ## Requirements
-- A SquidHack or DFHack build that is compatible with your version of DFxTwitch (Check the [Compatibility List](https://github.com/SquidCoderIndustries/DFxTwitch/wiki/Compatibilty-List))
+- A SquidHack or DFHack build that is compatible with your version of DFxTwitch (Check the [Compatibility List](https://github.com/SquidCoderIndustries/DFxTwitch/wiki/Compatibilty-List) (Though DFxTwitch does update SquidHack itself now, as of v0.0.1.30)
 - [DFxTwitch Scripts from the Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3483205297)
 
 ---
