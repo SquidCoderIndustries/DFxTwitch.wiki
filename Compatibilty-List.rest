@@ -1,12 +1,14 @@
 Check the title bar of DFxTwitch to see your version.
 
-+------------------------+---------------+----------------+
-| DFxTwitch Version      |   SquidHack   |     DFHack     |
-+========================+===============+================+
-| <= 0.0.1.28            | `51.11-r1.2`_ | Not Compatible |
-+------------------------+---------------+----------------+
-| >= 0.0.1.29            | `52.03-r1.1`_ | Not Compatible |
-+------------------------+---------------+----------------+
+These tables show the most current compatible versions of SquidHack and DFHack. Compatiblility for older versions of DFxTwitch are not updated, just the most current DFxTwitch.
+
++------------------------+---------------+----------------------+
+|    DFxTwitch Version   |   SquidHack   |        DFHack        |
++========================+===============+======================+
+| <= 0.0.1.28            | `51.11-r1.2`_ |    Not Compatible    |
++------------------------+---------------+----------------------+
+| >= 0.0.1.29            |  `52.03-r2`_  |  `DFHack 52.03-r2`_  |
++------------------------+---------------+----------------------+
 
 
 +------------------------+---------------+----------------+
@@ -24,4 +26,6 @@ Check the title bar of DFxTwitch to see your version.
 .. _51.11-r1.2: https://github.com/SquidCoderIndustries/DFxTwitch/releases/download/v0.1.0/SquidHack_Installer.exe
 .. _52.02-r2: https://files.squidcoder.com/squidhack/SquidHack_Installer-52.02-r2.exe
 .. _52.03-r1.1: https://files.squidcoder.com/squidhack/SquidHack_Installer-52.03-r1.1.exe
+.. _52.03-r2: https://files.squidcoder.com/squidhack/SquidHack_Installer-52.03-r2.exe
+.. _DFHack 52.03-r2: https://github.com/DFHack/dfhack/releases/tag/52.03-r2
 
