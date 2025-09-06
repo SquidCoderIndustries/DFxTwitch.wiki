@@ -1,0 +1,2 @@
+* `!checkprof` Prints in chat the list of unique, available professions. This one fills chat a lot if you are adding DFxTwitch to a large fort but it gets less filling as chatters claim dwarves.
+* `!modlist [vanilla]` Prints in chat the mods active on the current save. Adding the optional `vanilla` tag additionally shows the vanilla base game "mods"
